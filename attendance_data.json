@@ -1,0 +1,470 @@
+{
+    "min_criteria": 85,
+    "subjects": {
+        "chemistry": {
+            "attended": 57,
+            "total": 60,
+            "schedule": {
+                "Mon": 0,
+                "Tue": 0,
+                "Wed": 0,
+                "Thu": 0,
+                "Fri": 0,
+                "Sat": 0
+            }
+        },
+        "Electronics and Comunication": {
+            "attended": 56,
+            "total": 60,
+            "schedule": {
+                "Mon": 0,
+                "Tue": 0,
+                "Wed": 0,
+                "Thu": 0,
+                "Fri": 0,
+                "Sat": 0
+            }
+        }
+    },
+    "last_synced_date": "2026-12-09",
+    "profiles": {
+        "Bhagya N V (RNSIT - CSE-B)": {
+            "name": "Bhagya N V",
+            "college": "RNSIT",
+            "section": "CSE-B",
+            "min_criteria": 85,
+            "last_synced_date": "2026-12-09",
+            "routine_timetable": {
+                "duration": "forever",
+                "start_date": "2026-09-07",
+                "end_date": null,
+                "slots": [
+                    {
+                        "day": "Mon",
+                        "time": "9:20-10:15",
+                        "subject": "MAT"
+                    },
+                    {
+                        "day": "Mon",
+                        "time": "10:15-11:10AM",
+                        "subject": "PLC"
+                    },
+                    {
+                        "day": "Mon",
+                        "time": "11:30-12:25 PM",
+                        "subject": "ESC"
+                    },
+                    {
+                        "day": "Mon",
+                        "time": "12:25-1:20 PM",
+                        "subject": "CHE"
+                    },
+                    {
+                        "day": "Tue",
+                        "time": "9:20-10:15",
+                        "subject": "CHE"
+                    },
+                    {
+                        "day": "Tue",
+                        "time": "10:15-11:00 AM",
+                        "subject": "MAT"
+                    },
+                    {
+                        "day": "Tue",
+                        "time": "11:30-12:25 PM",
+                        "subject": "ESC"
+                    },
+                    {
+                        "day": "Tue",
+                        "time": "12;25-1:20",
+                        "subject": "PLC"
+                    },
+                    {
+                        "day": "Wed",
+                        "time": "9:20-10:15",
+                        "subject": "PLC"
+                    },
+                    {
+                        "day": "Wed",
+                        "time": "10:15-11:10 AM",
+                        "subject": "MAT"
+                    },
+                    {
+                        "day": "Wed",
+                        "time": "11:30-12:25 PM",
+                        "subject": "ESC"
+                    },
+                    {
+                        "day": "Wed",
+                        "time": "12:25-1:20",
+                        "subject": "CHE"
+                    },
+                    {
+                        "day": "Thu",
+                        "time": "11:30-12:25",
+                        "subject": "MAT"
+                    },
+                    {
+                        "day": "Thu",
+                        "time": "12:25-1:20",
+                        "subject": "ENG"
+                    },
+                    {
+                        "day": "Fri",
+                        "time": "9:20-11:10 AM",
+                        "subject": "CED"
+                    },
+                    {
+                        "day": "Fri",
+                        "time": "11:30-12:25 PM",
+                        "subject": "PLC"
+                    },
+                    {
+                        "day": "Fri",
+                        "time": "12:25-1:20 PM",
+                        "subject": "MAT"
+                    },
+                    {
+                        "day": "Sat",
+                        "time": "9:20-10:15 AM",
+                        "subject": "MAT"
+                    },
+                    {
+                        "day": "Sat",
+                        "time": "10:15-11:10 AM",
+                        "subject": "PLC"
+                    },
+                    {
+                        "day": "Sat",
+                        "time": "11:30-12:25",
+                        "subject": "CHE"
+                    },
+                    {
+                        "day": "Sat",
+                        "time": "12:25-1:20",
+                        "subject": "ESC"
+                    }
+                ]
+            },
+            "exam_timetable": [
+                {
+                    "date": "2026-12-21",
+                    "time": "9:30-12:30",
+                    "subject": "MAT"
+                },
+                {
+                    "date": "2026-12-22",
+                    "time": "9:30-12:30",
+                    "subject": "CHE"
+                }
+            ],
+            "subjects": {
+                "MAT": {
+                    "total": 81,
+                    "attended": 81
+                },
+                "PLC": {
+                    "total": 68,
+                    "attended": 68
+                },
+                "ESC": {
+                    "total": 55,
+                    "attended": 55
+                },
+                "CHE": {
+                    "total": 55,
+                    "attended": 55
+                },
+                "ENG": {
+                    "total": 13,
+                    "attended": 13
+                },
+                "CED": {
+                    "total": 13,
+                    "attended": 13
+                }
+            },
+            "synced_schedule_dates": [
+                "2026-09-07",
+                "2026-09-08",
+                "2026-09-09",
+                "2026-09-10",
+                "2026-09-11",
+                "2026-09-12",
+                "2026-09-13",
+                "2026-09-14",
+                "2026-09-15",
+                "2026-09-16",
+                "2026-09-17",
+                "2026-09-18",
+                "2026-09-19",
+                "2026-09-20",
+                "2026-09-21",
+                "2026-09-22",
+                "2026-09-23",
+                "2026-09-24",
+                "2026-09-25",
+                "2026-09-26",
+                "2026-09-27",
+                "2026-09-28",
+                "2026-09-29",
+                "2026-09-30",
+                "2026-10-01",
+                "2026-10-02",
+                "2026-10-03",
+                "2026-10-04",
+                "2026-10-05",
+                "2026-10-06",
+                "2026-10-07",
+                "2026-10-08",
+                "2026-10-09",
+                "2026-10-10",
+                "2026-10-11",
+                "2026-10-12",
+                "2026-10-13",
+                "2026-10-14",
+                "2026-10-15",
+                "2026-10-16",
+                "2026-10-17",
+                "2026-10-18",
+                "2026-10-19",
+                "2026-10-20",
+                "2026-10-21",
+                "2026-10-22",
+                "2026-10-23",
+                "2026-10-24",
+                "2026-10-25",
+                "2026-10-26",
+                "2026-10-27",
+                "2026-10-28",
+                "2026-10-29",
+                "2026-10-30",
+                "2026-10-31",
+                "2026-11-01",
+                "2026-11-02",
+                "2026-11-03",
+                "2026-11-04",
+                "2026-11-05",
+                "2026-11-06",
+                "2026-11-07",
+                "2026-11-08",
+                "2026-11-09",
+                "2026-11-10",
+                "2026-11-11",
+                "2026-11-12",
+                "2026-11-13",
+                "2026-11-14",
+                "2026-11-15",
+                "2026-11-16",
+                "2026-11-17",
+                "2026-11-18",
+                "2026-11-19",
+                "2026-11-20",
+                "2026-11-21",
+                "2026-11-22",
+                "2026-11-23",
+                "2026-11-24",
+                "2026-11-25",
+                "2026-11-26",
+                "2026-11-27",
+                "2026-11-28",
+                "2026-11-29",
+                "2026-11-30",
+                "2026-12-01",
+                "2026-12-02",
+                "2026-12-03",
+                "2026-12-04",
+                "2026-12-05",
+                "2026-12-06",
+                "2026-12-07",
+                "2026-12-08",
+                "2026-12-09"
+            ],
+            "manual_absences": {
+                "PYTHON": 3
+            }
+        },
+        "SUMA (RNSIT - CSE-B)": {
+            "name": "SUMA",
+            "college": "RNSIT",
+            "section": "CSE-B",
+            "min_criteria": 85,
+            "last_synced_date": "2026-12-08",
+            "routine_timetable": {
+                "duration": "1 month",
+                "start_date": "2026-12-08",
+                "end_date": "2027-01-06",
+                "slots": [
+                    {
+                        "day": "Mon",
+                        "time": "9:00-10:00",
+                        "subject": "MATHS"
+                    },
+                    {
+                        "day": "Mon",
+                        "time": "10:00-11:00",
+                        "subject": "E AND C"
+                    },
+                    {
+                        "day": "Mon",
+                        "time": "12:00-1:00",
+                        "subject": "PYTHON"
+                    },
+                    {
+                        "day": "Mon",
+                        "time": "2:00-3:00",
+                        "subject": "CHEMISTRY"
+                    }
+                ]
+            },
+            "exam_timetable": [],
+            "subjects": {
+                "MATHS": {
+                    "attended": 0,
+                    "total": 0
+                },
+                "E AND C": {
+                    "attended": 0,
+                    "total": 0
+                },
+                "PYTHON": {
+                    "attended": 0,
+                    "total": 0
+                },
+                "CHEMISTRY": {
+                    "attended": 0,
+                    "total": 0
+                }
+            }
+        },
+        "RADHA (RNSIT - CSE-A)": {
+            "name": "RADHA",
+            "college": "RNSIT",
+            "section": "CSE-A",
+            "min_criteria": 85,
+            "last_synced_date": "2026-12-08",
+            "routine_timetable": {
+                "duration": "forever",
+                "start_date": "2026-12-08",
+                "end_date": null,
+                "slots": []
+            },
+            "exam_timetable": [],
+            "subjects": {}
+        }
+    },
+    "shared_timetables": {
+        "rnsit::cse-b": {
+            "duration": "forever",
+            "start_date": "2026-09-07",
+            "end_date": null,
+            "slots": [
+                {
+                    "day": "Mon",
+                    "time": "9:20-10:15",
+                    "subject": "MAT"
+                },
+                {
+                    "day": "Mon",
+                    "time": "10:15-11:10AM",
+                    "subject": "PLC"
+                },
+                {
+                    "day": "Mon",
+                    "time": "11:30-12:25 PM",
+                    "subject": "ESC"
+                },
+                {
+                    "day": "Mon",
+                    "time": "12:25-1:20 PM",
+                    "subject": "CHE"
+                },
+                {
+                    "day": "Tue",
+                    "time": "9:20-10:15",
+                    "subject": "CHE"
+                },
+                {
+                    "day": "Tue",
+                    "time": "10:15-11:00 AM",
+                    "subject": "MAT"
+                },
+                {
+                    "day": "Tue",
+                    "time": "11:30-12:25 PM",
+                    "subject": "ESC"
+                },
+                {
+                    "day": "Tue",
+                    "time": "12;25-1:20",
+                    "subject": "PLC"
+                },
+                {
+                    "day": "Wed",
+                    "time": "9:20-10:15",
+                    "subject": "PLC"
+                },
+                {
+                    "day": "Wed",
+                    "time": "10:15-11:10 AM",
+                    "subject": "MAT"
+                },
+                {
+                    "day": "Wed",
+                    "time": "11:30-12:25 PM",
+                    "subject": "ESC"
+                },
+                {
+                    "day": "Wed",
+                    "time": "12:25-1:20",
+                    "subject": "CHE"
+                },
+                {
+                    "day": "Thu",
+                    "time": "11:30-12:25",
+                    "subject": "MAT"
+                },
+                {
+                    "day": "Thu",
+                    "time": "12:25-1:20",
+                    "subject": "ENG"
+                },
+                {
+                    "day": "Fri",
+                    "time": "9:20-11:10 AM",
+                    "subject": "CED"
+                },
+                {
+                    "day": "Fri",
+                    "time": "11:30-12:25 PM",
+                    "subject": "PLC"
+                },
+                {
+                    "day": "Fri",
+                    "time": "12:25-1:20 PM",
+                    "subject": "MAT"
+                },
+                {
+                    "day": "Sat",
+                    "time": "9:20-10:15 AM",
+                    "subject": "MAT"
+                },
+                {
+                    "day": "Sat",
+                    "time": "10:15-11:10 AM",
+                    "subject": "PLC"
+                },
+                {
+                    "day": "Sat",
+                    "time": "11:30-12:25",
+                    "subject": "CHE"
+                },
+                {
+                    "day": "Sat",
+                    "time": "12:25-1:20",
+                    "subject": "ESC"
+                }
+            ]
+        }
+    }
+}
